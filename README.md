@@ -15,6 +15,9 @@ The first experiment tackles the first question. The second requires a way to tr
 | [Interaction](docs/INTERACTION.md) | Caller experience and failure semantics |
 | [Trust](docs/TRUST.md) | Who speaks for whom |
 | [Experiment 01](docs/EXPERIMENTS.md) | A two-server comparison with measurable outcomes |
+| [SYM-01 specification](proposals/SYM-01.md) | Distributed entity operations — companion specification (18 December 2026) |
 | [Open proposals](proposals/README.md) | Decisions that need evidence |
 
 Sym could begin as an optional Morpheus module. The research is open to other implementations. No working federation service, registered identifier scheme or approved protocol is included.
+
+The Morpheus implementation and test report for SYM-01 is in the Morpheus repository: [docs/SYM-01.md](https://github.com/zeptosphere/morpheus/blob/sym-01/docs/SYM-01.md).
